@@ -2,7 +2,7 @@
 
 A REST API for exploring Indian dishes: browse, search, get suggestions while typing, and find out what you can cook with the ingredients you have.
 
-**Stack:** TypeScript, Node.js, Express 5, Prisma, PostgreSQL (Neon), Zod
+**Stack:** TypeScript, Node.js, Express 5, Prisma, PostgreSQL (Neon)
 
 ## API
 
